@@ -1,2 +1,1 @@
-Objective: Practice creating branches, merging, and resolving conflicts.
-Modification in main branch.
+Objective: Practice branching and merging in Git.
